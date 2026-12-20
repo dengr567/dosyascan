@@ -1,0 +1,22 @@
+{
+  "appId": "ru.dostavello.courier",
+  "appName": "Достаvello",
+  "webDir": "out",
+  "backgroundColor": "#0f1115",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0f1115"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 600,
+      "backgroundColor": "#0f1115",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#171a21",
+      "overlaysWebView": false
+    }
+  }
+}
